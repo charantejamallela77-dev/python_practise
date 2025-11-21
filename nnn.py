@@ -12,8 +12,8 @@ for i in range(1,26):
     r-=1
     c+=1   
     if r == -1 and c==n:
-        r +=0
-        c -=1
+        r =0
+        c =n-2
     elif r == -1:
         r = n-1
     elif c == n:
